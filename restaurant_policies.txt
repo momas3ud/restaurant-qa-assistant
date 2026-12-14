@@ -1,0 +1,7 @@
+field,details
+Allergen Information,"Our flour/breading is gluten-free. Dairy is used in several sauces (ranch, blue cheese, buttermilk) and the Korean Chicken sauce contains soy. We use separate fryers for chicken items vs. sides, but we operate a shared kitchen with no dedicated allergen-free prep area or utensils. Please inform staff of any allergies before ordering."
+Payment,We accept both cash and card. No minimum purchase required for card payments.
+Parking,"No restaurant-specific lot. We share a common parking area with the other businesses in our strip (about 5 storefronts total, including ours)."
+Catering Policy,"No minimum order size. Orders must be placed at least 24 hours in advance. Discounts are evaluated case-by-case depending on order size."
+Drive thru,No Drive thru.
+Dine-In,We offer full dine-in seating with tables available for walk-ins and reservations.

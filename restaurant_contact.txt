@@ -1,0 +1,6 @@
+field,details
+Address,"210 E Parkwood Dr, Friendswood, TX 77546"
+Phone,(281) 993-4124
+Online Ordering (DoorDash),https://www.doordash.com/store/chick-n-run-friendswood-29211648/
+Online Ordering (Square/Website),https://chick-n-run.square.site/
+Instagram,@chicknrunhtx
